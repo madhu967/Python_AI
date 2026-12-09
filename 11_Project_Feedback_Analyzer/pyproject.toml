@@ -1,0 +1,27 @@
+[project]
+name = "11-project-feedback-analyzer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "madhu967", email = "ijjimadhu@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.166.0",
+    "google-genai>=3.8.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+11-project-feedback-analyzer = "_11_project_feedback_analyzer:main"
+
+[tool.uv.build-backend]
+module-name = "_11_project_feedback_analyzer"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
